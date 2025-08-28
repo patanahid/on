@@ -1,0 +1,22 @@
+{
+	"extensionName": {
+		"message": "one sec | Website Blocker, Screen Time, Digital Detox, ADHD, Block Websites",
+		"description": "Name of our extension, including a tagline primarily for SEO."
+	},
+	"extensionNameShort": {
+		"message": "one sec | Website Blocker & Focus Companion",
+		"description": "Shorter alternative for extension name, used in the Edge and Firefox stores to comply with character limits."
+	},
+	"extensionNameMinimal": {
+		"message": "one sec",
+		"description": "Minimal alternative for extension name, used for Safari as we don't need to SEO there."
+	},
+	"extensionDescription": {
+		"message": "one sec gives you the chance to think twice – before you get sucked into an endless loophole designed to draw you in for hours.",
+		"description": "Description of the extension shown in storefronts, also valuable for SEO."
+	},
+	"extensionDescriptionMinimal": {
+		"message": "Stop mindless scrolling.",
+		"description": "Minimal alternative for extension description, used for Safari as we don't need to SEO there."
+	}
+}

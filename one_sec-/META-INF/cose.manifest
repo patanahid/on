@@ -1,0 +1,297 @@
+Manifest-Version: 1.0
+
+Name: onboarding.html
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: KbijVC6NV/M+FTjgKmMx9xyCuEk=
+SHA256-Digest: 6J/ujuVgu8PgC6+QFCSxY89xhSSaqrXm464gqy80S7g=
+
+Name: .DS_Store
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: qCM5MgdlTsTuUDuvd3Cv3mLYoiM=
+SHA256-Digest: yzCEmE0Qh975Xim+Az23Tr+yfMC1F/eZJRHrvPo9IiA=
+
+Name: base.css
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: OReq1714W8mZ31MQFpR8BuHTaA0=
+SHA256-Digest: aNarKiudXk1fOW6HycsM87nk7J/pNil8pBxTn5489D4=
+
+Name: dashboard.html
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: +cZQINGJBvVVDDNnSqa5YQO/5X4=
+SHA256-Digest: UcKHAZYPFB+F9pZylT1udWr3Ur1pYwv+O9WoXXGkKYE=
+
+Name: manifest.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: xXJPYKv0bCNwL4MnHdOaQP5L0GI=
+SHA256-Digest: FoJMRLMG7M9WMiJwxo51E6NWpl+sxlJVkhx358FJtvo=
+
+Name: popup.html
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: bCYrpf+eaPvco8ttvFTcCIMhehw=
+SHA256-Digest: EPcFuPSrrBhP5eZf0aFmNamoRVNP74K53CWPpdObdq4=
+
+Name: fonts/OpenRunde-Bold.woff
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: N+BfFoAeh1bXKDkJW3mm75KQ3co=
+SHA256-Digest: xLogP9WBvi5wMEi3sMb8aV97aZPldOoyy7LZpCooMdg=
+
+Name: fonts/Inter-Regular.ttf
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: z6eA0LULK7fqy4KYTxsYqVqqQMU=
+SHA256-Digest: MSfwuHM4fuN+IEATWgbp6cBQMPUJ62NolSm+zyi1A4Q=
+
+Name: fonts/Inter-Bold.ttf
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: R/8Hx1dGaCEzuB56wFN85QpMmRY=
+SHA256-Digest: QSwGjqtvNuaAfWMP+JEnFl6OTT6GU0NM37VrYM3MOjI=
+
+Name: fonts/Inter-Medium.ttf
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 529YCBHgMYE+cVATGgckgRzdc3o=
+SHA256-Digest: pkX1VJLRyM2s5Dxyvoy+wI5oC1qG2LTC0cUNbkHpzJY=
+
+Name: fonts/OpenRunde-Bold.woff2
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: sh6WdegxUPLwf6maNVTPdFTJOG8=
+SHA256-Digest: mmTqvlOJAFDEYGyi3vdcD3t45b+x5Fse5ZlR8wzq55o=
+
+Name: fonts/Inter-SemiBold.ttf
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: XgxE5X5+CQJS159iKJnmdYW7iSw=
+SHA256-Digest: sLVA5pv2cXAW4zh0Zw4JrPS//Cyj9MHPF0pP9pYwjGU=
+
+Name: icons/icon-16.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: QabeI/9iZMxibBGOVSM9rgOeoVI=
+SHA256-Digest: XZRRuy7I1+wwAjLD0kVw1MpF8tCUY36xAPyrwDh9hjE=
+
+Name: icons/icon-128.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: PKyiweM3fc+TfgwIF0J4furOVMA=
+SHA256-Digest: HEeLq2ygRCKaW8Tr5EejmegyYV3MCX+6MWFj/IQJp+w=
+
+Name: icons/icon-beta-32.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: aOnOvgAR0//8NvKbDshbgmSB1Wg=
+SHA256-Digest: ZzciMNEN/ynrYgDLxYz3Iq0n4euWgQJZD1JC28akAe4=
+
+Name: icons/icon-beta-16.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: fPq4IUz+NIaFYPDEjnjq3wdEAMY=
+SHA256-Digest: ULetT5VCx4sl4ctOEFypqJXVC9ZJevJeuIB4sF084pc=
+
+Name: icons/icon.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: QabeI/9iZMxibBGOVSM9rgOeoVI=
+SHA256-Digest: XZRRuy7I1+wwAjLD0kVw1MpF8tCUY36xAPyrwDh9hjE=
+
+Name: icons/icon-beta-128.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: /ybI2OXHiWcmysOosC4bDrsT0yU=
+SHA256-Digest: tTCFkz51qQthay7vpmohRcMCkgxRXuBazSmhemxa9tI=
+
+Name: icons/icon-48.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 568lcLsRg/6sFmU5LyvOJnoxYrE=
+SHA256-Digest: MRRI2HcN5X7hJW38LfQJvRSHl2C8nTZvxdJu862wjZ4=
+
+Name: icons/icon-32.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: mvHhYFx0vI/iX590yIFMlcxMFIk=
+SHA256-Digest: YMD4035tnMnFh7ByZMqJWgck0B3z1BpsY/A/Mudo+7Q=
+
+Name: icons/icon-beta-48.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: ydlPmnCNmF7ptjKWW1bvLcC2Ao8=
+SHA256-Digest: DVIC357bMsVh5Fbr/DNyxIh7JIvrwaCH9piR2rGWHVg=
+
+Name: js/background.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: BFsX9AhP0HfOKtSMLmTJ5dCs+pw=
+SHA256-Digest: LJLu81m+N3vs5iwrHgf3Cw6dYJHesXLBOU7Z4eJ+UDY=
+
+Name: js/background.js.LICENSE.txt
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 9Bknb2QhrGAkBI6ykW6UDahtGdc=
+SHA256-Digest: hwOBbRFtTWMGvDD8OypGs9RbGM7BkneZqx7YExOdxGs=
+
+Name: js/vendor.js.LICENSE.txt
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: bqRhAwbXjtwNZiJu9HPgABQUXTQ=
+SHA256-Digest: RYM+k6BlExVyEeH1IhmcU9P+irC1Z1BfNt7vB+459VQ=
+
+Name: js/popup.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: uv7hKeuqbvC+HyJsnU4FPQENvzw=
+SHA256-Digest: oUx+SKgU191GXPZdfQHDDvdIGD+djd78MWHY0gx6VRU=
+
+Name: js/content.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: eKLkijwaC6AIbRJY+YnPXWItgy0=
+SHA256-Digest: i0tryItL8Y1U4BAWkwDcpDH07G64cd8zLmI7dJxbnXY=
+
+Name: js/vendor.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 9NXooNZuBKaZ68nnQmZpHz1xSZw=
+SHA256-Digest: lATw9HoFcLeaOsp36a7QTlEcGr6PvCWPS5weWmr4J38=
+
+Name: js/onboard.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: gFBnRt4SQ2omLhAKm+BCnlZTm28=
+SHA256-Digest: jsVdfEseZKBfE1fSiSLAodX7HQeUGKjjNB3XOUuCnKE=
+
+Name: js/dashboard.js
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 0et5k8JhT2WsbqTAe9SQxrbL29U=
+SHA256-Digest: YLSciLFBcQ/I6YgTJpl9+0aSRFGsnzK+7NIeEE7zsX0=
+
+Name: images/.DS_Store
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: BCU+RM+9SfbJ+cAZ+UhAxzy97BE=
+SHA256-Digest: rm1JXCjUfSH7NfsTWXeXM0nZBVEHUnhrBkJJ3OoMu7g=
+
+Name: images/guy-reading-light.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: xSTTYgdefD6FmGed7ULGOWHbpdc=
+SHA256-Digest: M3IbtHWG1ZXECFXwvplRkrV2HIcOox5D0yD35CuBCeo=
+
+Name: images/super-bear.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: HUlDtAte68gRC5mNUEZXVosb6uA=
+SHA256-Digest: dT8F0diQV7ZxKVJdfwvBu2o3D7OC7QkdFW6Sj6UtCdA=
+
+Name: images/guy-reading.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: dIhz+w2+vLVbE9VwLHckuXoRK3w=
+SHA256-Digest: IBhbQagiHmlRudecagMte6zM78n/ez0lNWSSTRtBlLo=
+
+Name: images/feedback-dark.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 60tVWoEbWEx+F72RmW8wHwRKW8U=
+SHA256-Digest: sSNzacI34y5w9gpqMuhsbY4HUQWGVr1IvFBml9L4g/c=
+
+Name: images/hourglass.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: ACbgglTA6G46xBr8t/JBJ3TPYc0=
+SHA256-Digest: Y09K7jPjsCME9BpCFCpctgnDnB5EPRWQgfxnjx7+/O4=
+
+Name: images/logo.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: QwhZt8gJWjp9iFSS/L2Ee6dwFw0=
+SHA256-Digest: A8M8ZZZqu2ofR57nG7QT9I4u+oZ2O/pQFv+dQjN65S4=
+
+Name: images/one_sec_brain.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 8Sx2GlpJMerGjdOhwSPxPxsVZyU=
+SHA256-Digest: JtLCjbgouV2LNEXBa7+PcR/wBwXt9bYe6y84X5rbAIk=
+
+Name: images/feedback-light.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: +3vPtlXx2dJ1dICaYsVNZIdq9vM=
+SHA256-Digest: VCt/lqcQ9kKT7dUnjTqJYW+GKydKMQ4IsNsFd7pMfOE=
+
+Name: images/account-signup-tmp.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: Ziyih4bhHtOgeS31G9Lc5W/1dn8=
+SHA256-Digest: YyOZlpp4Uix9SNaPUMKZ8OGJgkPGJ7iAFcNJAfvr0zA=
+
+Name: images/help-light.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: iHxMdhIqNe5dLdyBvZPBRbFjdII=
+SHA256-Digest: kLw99Rx1x/99sF862071oCH1Xt2I/Ix6rMCZGWjx3Xg=
+
+Name: images/Onboarding_Light.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 1deuLGrtrZVRzeBP4F53BK4rsa0=
+SHA256-Digest: r7u8HIDOXytCx5Lkjv51BPsnyepkYXL+LPErpqUvSU0=
+
+Name: images/help-dark.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: Jx69WkebvNDCVg896+lqa47ZC4E=
+SHA256-Digest: 4FMI/p8h4Vzvp4gwlVspMAG1HoQDv3/NX55s6Qrb+qc=
+
+Name: images/guy-reading-dark.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: C0moSDHvrVsRoXcbGdIBLFQoH4g=
+SHA256-Digest: 23DlSnl8eC3UW3gOOs6K40HECABTIIqnCO46A6j3lXw=
+
+Name: images/guides/safari-16.3-macos.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: MNYyJ56MahaDb+lb9Cx3bk4855Y=
+SHA256-Digest: lwsQTUPzdf63LPfpGsgKOfDkMYn0Mn3gA4u33dsCgSw=
+
+Name: images/guides/chrome-121-macos.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: Cc0DkXag/JbKJorAIGGIFRKjsN4=
+SHA256-Digest: SbvTBA4GclNn4M3O0MUgIlubuV6qjpyRlfTINoxtqmw=
+
+Name: images/guides/edge-122-macos.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: ibJdDF8p/EsjDIvU1dNkSfe/Za0=
+SHA256-Digest: rB8hw/9OO6HuOkZVQ49xZrxvL/b5oUZgXPUnoPKi3A4=
+
+Name: images/guides/firefox-122-macos.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: zd+tAzFX+ykDAM91DiBzOYUhWm8=
+SHA256-Digest: hFTg/JWXk4MHMulKSXARO2iK1FeT7zVEnCwE/293muU=
+
+Name: images/pin-guides/chrome-121-macos.png
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: Cc0DkXag/JbKJorAIGGIFRKjsN4=
+SHA256-Digest: SbvTBA4GclNn4M3O0MUgIlubuV6qjpyRlfTINoxtqmw=
+
+Name: _locales/de/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
+Name: _locales/zh/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
+Name: _locales/pt/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
+Name: _locales/ru/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
+Name: _locales/ko/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
+Name: _locales/es/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
+Name: _locales/en/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: 9/w8RyGLMI+5AelM8ZhQTcwL2Ig=
+SHA256-Digest: j1hInOhreRrphkgz5/ZTl4SsP5+tECV2gdG1Jjt8pso=
+
+Name: _locales/ja/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
+Name: _locales/da/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
+Name: _locales/nl/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: bsfypFZ3bHtcV6ETosvLhayiu4U=
+SHA256-Digest: LAaxfaFKszZLDpIWa1+r9sqGg7sgr7y4/07AyESXm2I=
+
+Name: _locales/it/messages.json
+Digest-Algorithms: SHA1 SHA256
+SHA1-Digest: VCmC3ktwiijlAYJAIw5LMOldWck=
+SHA256-Digest: t+DM9EhfnLxD35kDwRy3klYztx0IIaY1Qeo1Sra6XVc=
+
